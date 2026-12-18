@@ -1,0 +1,7 @@
+-r full.txt
+sentence-transformers>=3.3,<4
+transformers>=4.45,<4.50
+sentencepiece
+protobuf
+rank-bm25
+openai>=1.60
